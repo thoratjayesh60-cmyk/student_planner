@@ -26,7 +26,6 @@ try:
     for subject_name, total_tasks in results:
         print("Subject:", subject_name)
         print("Total Task:",total_tasks)
-        print("changing something")
         print("--------------------")
 
     
